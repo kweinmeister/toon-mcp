@@ -14,7 +14,7 @@
 	"dependencies": {
 		"@modelcontextprotocol/sdk": "1.32.2",
 		"@toon-format/toon": "^4.4.0",
-		"fastmcp": "^4.30.16",
+		"fastmcp": "^4.30.35",
 		"tsx": "^4.23.15",
 		"zod": "^4.6.7"
 	},
